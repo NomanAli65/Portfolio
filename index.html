@@ -398,6 +398,14 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
           <img class="shot" src="shots/ma-quotes.jpg" alt="myAlfred: buy insurance across categories" data-app="5">
           <img class="shot" src="shots/ma-policies.jpg" alt="myAlfred: policy documents" data-app="5">
           <img class="shot" src="shots/ma-services.jpg" alt="myAlfred: services and support" data-app="5">
+          <img class="shot" src="shots/cf-jam.jpg" alt="Critter Fever: clear the critter jam" data-app="6">
+          <img class="shot" src="shots/cf-tap.jpg" alt="Critter Fever: tap a car to fill the seats" data-app="6">
+          <img class="shot" src="shots/cf-map.jpg" alt="Critter Fever: level map" data-app="6">
+          <img class="shot" src="shots/cf-city.jpg" alt="Critter Fever: a cozy city full of critters" data-app="6">
+          <img class="shot" src="shots/tv-midnight.jpg" alt="TvRemote: Midnight theme remote" data-app="7">
+          <img class="shot" src="shots/tv-candy.jpg" alt="TvRemote: Candy theme" data-app="7">
+          <img class="shot" src="shots/tv-arena.jpg" alt="TvRemote: Arena theme" data-app="7">
+          <img class="shot" src="shots/tv-themes.jpg" alt="TvRemote: theme picker" data-app="7">
           </div>
         </div>
         <div class="switch" role="group" aria-label="Choose an app">
@@ -407,6 +415,8 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
           <button data-app="2" type="button"><i style="background:#e8879a"></i>Lydia.com</button>
           <button data-app="3" type="button"><i style="background:#3b82c4"></i>ETCHA</button>
           <button data-app="4" type="button"><i style="background:#c08a4a"></i>Horse Match</button>
+          <button data-app="6" type="button"><i style="background:#f5b82e"></i>Critter Fever</button>
+          <button data-app="7" type="button"><i style="background:#4d7cff"></i>TvRemote</button>
         </div>
         <div class="storelinks" id="storeLinks"></div>
       </div>
@@ -527,6 +537,32 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
         <h3>Porttuo</h3>
         <p>Two-sided freight marketplace matching shippers with truck drivers: separate customer and driver apps on one Supabase backend.</p>
         <div class="tags"><span>React Native</span><span>Supabase</span><span>Marketplace</span></div>
+      </article>
+
+      <article class="card half hud reveal">
+        <div class="meta"><span>Own product · Mobile game</span><span class="wip">◆ Launching · Google Play</span></div>
+        <h3>Critter Fever: Taxi Jam</h3>
+        <p>A traffic-jam puzzle game I designed and built solo. Clear the jammed parking lot and send every critter to the beach, school, park, cinema or zoo, across a level map of ever-trickier lots.</p>
+        <div class="thumbs" style="grid-template-columns:repeat(4,1fr)"><img src="shots/cf-jam.jpg" alt="Critter Fever: clear the jam" loading="lazy" style="aspect-ratio:9/16"><img src="shots/cf-tap.jpg" alt="Critter Fever: tap a car" loading="lazy" style="aspect-ratio:9/16"><img src="shots/cf-map.jpg" alt="Critter Fever: level map" loading="lazy" style="aspect-ratio:9/16"><img src="shots/cf-city.jpg" alt="Critter Fever: critter city" loading="lazy" style="aspect-ratio:9/16"></div>
+        <ul>
+          <li>Smooth vehicle and critter motion with <b>Reanimated 4</b> and SVG, plus a puzzle solver behind the hint and shuffle boosters</li>
+          <li>Full game economy: coins, boosters, daily rewards, a starter pack and AdMob ads paced at natural breaks</li>
+          <li><b>Firebase Analytics</b> on every level to measure retention and where players get stuck</li>
+        </ul>
+        <div class="tags"><span>Expo SDK 58</span><span>Reanimated 4</span><span>RevenueCat</span><span>AdMob</span><span>Firebase</span></div>
+      </article>
+
+      <article class="card half hud reveal">
+        <div class="meta"><span>Own product · iOS</span><span class="wip">◆ In development</span></div>
+        <h3>TvRemote</h3>
+        <p>A Wi-Fi TV remote for iPhone that controls Roku, Samsung, LG webOS and Google / Android TV. Four themes, and every key feels physical: it sinks, lights up and clicks.</p>
+        <div class="thumbs" style="grid-template-columns:repeat(4,1fr)"><img src="shots/tv-midnight.jpg" alt="TvRemote Midnight theme" loading="lazy"><img src="shots/tv-candy.jpg" alt="TvRemote Candy theme" loading="lazy"><img src="shots/tv-arena.jpg" alt="TvRemote Arena theme" loading="lazy"><img src="shots/tv-themes.jpg" alt="TvRemote theme picker" loading="lazy"></div>
+        <ul>
+          <li>Each TV platform's own network protocol, written from scratch, including the bit of <b>protobuf</b> Android TV needs</li>
+          <li>Finds TVs by scanning the Wi-Fi, with a fix-connection checklist per brand and auto-reconnect</li>
+          <li>Shaped by 600 competitor reviews: core keys free forever, no ad on any button press</li>
+        </ul>
+        <div class="tags"><span>Expo Router</span><span>TypeScript</span><span>Local network</span><span>RevenueCat</span></div>
       </article>
 
       <article class="card full hud reveal">
@@ -745,7 +781,9 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
     [[IOS, 'https://apps.apple.com/us/app/lydia-com/id6789234777'], [PLAY, 'https://play.google.com/store/apps/details?id=com.lydiallc.app'], [WEB, 'https://lydia.com/']],
     [[IOS, 'https://apps.apple.com/us/app/etcha/id6749861959'], [PLAY, 'https://play.google.com/store/apps/details?id=com.etcha.app'], [WEB, 'https://etcha.us/']],
     [[IOS, 'https://apps.apple.com/app/horse-match/id1545966083'], [PLAY, 'https://play.google.com/store/apps/details?id=com.horsematch'], [WEB, 'https://horsematch.com/']],
-    [[IOS, 'https://apps.apple.com/ae/app/myalfred-insurance-rewards/id6443714956'], [PLAY, 'https://play.google.com/store/apps/details?id=com.myalfred.app'], [WEB, 'https://myalfred.com/']]
+    [[IOS, 'https://apps.apple.com/ae/app/myalfred-insurance-rewards/id6443714956'], [PLAY, 'https://play.google.com/store/apps/details?id=com.myalfred.app'], [WEB, 'https://myalfred.com/']],
+    [],
+    []
   ];
   const shots = $$('.shot'), btns = $$('.switch button'), store = $('#storeLinks'), screen = $('#screen');
   const pbar = document.createElement('div'); pbar.className = 'progress'; screen.appendChild(pbar);
@@ -756,7 +794,7 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
     shots.forEach(s => s.classList.remove('on')); l[idx].classList.add('on');
     pbar.innerHTML = l.map((_, k) => '<span class="' + (k < idx ? 'done' : k === idx && !reduce ? 'run' : k === idx ? 'done' : '') + '"><b></b></span>').join('');
     btns.forEach(b => b.classList.toggle('on', +b.dataset.app === app));
-    store.innerHTML = STORES[app].map(l => '<a class="store" href="' + l[1] + '">' + l[0] + '</a>').join('');
+    store.innerHTML = STORES[app].length ? STORES[app].map(l => '<a class="store" href="' + l[1] + '">' + l[0] + '</a>').join('') : '<span class="store" style="color:var(--muted)">' + (app === 6 ? 'Launching on Google Play' : 'In development · iOS') + '</span>';
   };
   const next = () => { idx++; if (idx >= list().length) { idx = 0; app = (app + 1) % STORES.length; } render(); };
   const start = () => { clearInterval(timer); if (!reduce) timer = setInterval(next, 3600); };
