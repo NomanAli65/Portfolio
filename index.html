@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noman Ali · React Native & Forward Deployed AI Engineer</title>
-<meta name="claude:search" content="Personal developer portfolio for a senior React Native engineer moving into forward deployed AI work. Dark slate site with an orange accent, smooth inertia scrolling, a glowing wave that covers the hero, a pinned statement with a ring that draws itself, project cards and an AI agent demo terminal. Also a resume site or dev portfolio.">
-<meta name="description" content="Noman Ali, Senior React Native Engineer moving into forward deployed AI engineering. I ship iOS and Android apps, and I put AI into production inside real products and client systems.">
+<meta name="claude:search" content="Personal developer portfolio for a senior React Native engineer moving into forward deployed AI work. Dark slate site with an orange accent, smooth inertia scrolling, a glowing wave that covers the hero, a pinned statement with a ring that draws itself, PreflightPass as the headline project with a real scan in a terminal, project cards and a screenshot of the App leads desktop app. Also a resume site or dev portfolio.">
+<meta name="description" content="Noman Ali, Senior React Native Engineer moving into forward deployed AI engineering. 8+ years and 30+ iOS and Android apps. I put AI into production inside real products and client systems.">
 <meta name="theme-color" content="#171c24">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -161,7 +161,7 @@ h2 .ac { color: var(--accent); }
 .stat:last-child { border-right: 0; }
 .stat b { display: block; font-family: var(--display); font-weight: 700; font-size: 36px; line-height: 1; letter-spacing: -0.02em; }
 .stat b sup { font-size: 18px; color: var(--accent); vertical-align: top; margin-left: 2px; }
-.stat span { display: block; margin-top: 8px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.stat > span { display: block; margin-top: 8px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
 
 /* Marquee */
 .marquee { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; background: rgba(16,21,29,.8); position: relative; z-index: 2; }
@@ -200,6 +200,17 @@ h2 .ac { color: var(--accent); }
 .links a:hover { border-color: var(--accent); color: var(--accent); }
 .links svg { width: 13px; height: 13px; }
 
+/* Headline project */
+.lead-card { margin-top: 44px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding: 40px; border-color: rgba(255,107,61,.45); }
+.lead-copy { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.lead-card h3 { font-size: clamp(28px, 3.5vw, 44px); line-height: 1.06; letter-spacing: -0.025em; text-wrap: balance; }
+.lead-card .ctas { margin-top: 4px; }
+.lead-card .tags { margin-top: 0; }
+.lead-card .term .body { min-height: 430px; }
+.bento.after { margin-top: 16px; }
+.big-num b span { font: inherit; color: inherit; max-width: none; }
+.wide-shot { width: 100%; height: auto; display: block; border-radius: 5px; border: 1px solid var(--line); }
+.card .cap { font-size: 13px; margin-top: -6px; }
 /* Terminal */
 .term { border: 1px solid var(--line); border-radius: var(--r); background: #10151d; font-family: var(--mono); font-size: 12.5px; overflow: hidden; }
 .term .bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 11px; }
@@ -303,6 +314,9 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
   .stage { display: none; }
   .bento, .proof { grid-template-columns: 1fr; }
   .card, .card.wide, .card.half { grid-column: auto; }
+  .lead-card { grid-template-columns: minmax(0, 1fr); padding: 26px; gap: 26px; }
+  .lead-card .term .body { min-height: 0; }
+  .term .bar em { white-space: nowrap; } .term .bar span { white-space: nowrap; overflow: hidden; }
   .arch { grid-template-columns: 1fr; }
   .wire { width: 1px; height: 22px; justify-self: center; }
   .wire::after { display: none; }
@@ -364,12 +378,12 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
           <span class="ln"><span class="ac">&amp; AI to</span></span>
           <span class="ln"><span class="out">production.</span></span>
         </h1>
-        <p class="tag">8+ years shipping <em>iOS and Android</em> apps. Now I put AI to work inside real products and real client systems, from the first call to the live release.</p>
+        <p class="tag">8+ years and <em>30+ iOS and Android apps</em>. Now I put AI to work inside real products and real client systems, from the first call to the live release.</p>
         <p class="ticker"><span class="p">&gt; now_building:</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
         <div class="ctas">
           <a class="btn primary" href="#contact">Start a project
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn" href="#fde">How I deploy AI</a>
+          <a class="btn" href="#preflight">See PreflightPass</a>
           <a class="btn" href="Resume.html">Resume</a>
           <a class="btn" href="Noman_Ali_Resume.pdf" download>Download CV</a>
         </div>
@@ -451,7 +465,7 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
   <div class="wrap">
     <div class="stats reveal">
       <div class="stat"><b><span data-count="8">8</span><sup>+</sup></b><span>years shipping mobile</span></div>
-      <div class="stat"><b data-count="6">6</b><span>apps live on the stores</span></div>
+      <div class="stat"><b><span data-count="30">30</span><sup>+</sup></b><span>apps worked on</span></div>
       <div class="stat"><b><span data-count="4">4</span><sup>+</sup></b><span>years leading RN teams</span></div>
       <div class="stat"><b data-count="3">3</b><span>AI products built</span></div>
     </div>
@@ -459,8 +473,8 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
 
   <div class="marquee" aria-hidden="true">
     <div class="track" id="track">
-      <span>React Native</span><span>Expo</span><span>TypeScript</span><span class="ai">LLM integration</span><span>Node.js</span><span class="ai">AI agents</span><span>AWS Cognito</span><span>SQS</span><span class="ai">Gemini</span><span>Supabase</span><span class="ai">Claude Code</span><span>Laravel</span><span>RevenueCat</span><span class="ai">Tool calling</span><span>EAS Build</span><span>Vercel</span>
-      <span>React Native</span><span>Expo</span><span>TypeScript</span><span class="ai">LLM integration</span><span>Node.js</span><span class="ai">AI agents</span><span>AWS Cognito</span><span>SQS</span><span class="ai">Gemini</span><span>Supabase</span><span class="ai">Claude Code</span><span>Laravel</span><span>RevenueCat</span><span class="ai">Tool calling</span><span>EAS Build</span><span>Vercel</span>
+      <span>React Native</span><span>Expo</span><span>TypeScript</span><span class="ai">LLM integration</span><span>Node.js</span><span class="ai">MCP servers</span><span>AWS Cognito</span><span>SQS</span><span class="ai">Gemini</span><span>Supabase</span><span class="ai">Claude Code</span><span>Laravel</span><span>RevenueCat</span><span class="ai">Tool calling</span><span>EAS Build</span><span>Vercel</span>
+      <span>React Native</span><span>Expo</span><span>TypeScript</span><span class="ai">LLM integration</span><span>Node.js</span><span class="ai">MCP servers</span><span>AWS Cognito</span><span>SQS</span><span class="ai">Gemini</span><span>Supabase</span><span class="ai">Claude Code</span><span>Laravel</span><span>RevenueCat</span><span class="ai">Tool calling</span><span>EAS Build</span><span>Vercel</span>
     </div>
   </div>
 
@@ -468,9 +482,27 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
   <section id="work">
     <div class="sh">
       <div><div class="idx">01 / Work</div><h2 class="split">What I've built</h2></div>
-      <p class="reveal">Production systems at my current company, AI apps I designed and shipped myself, and years of client apps live on both stores.</p>
+      <p class="reveal">More than 30 apps in 8 years: production systems at my current company, my own products, and client apps on both stores.</p>
     </div>
-    <div class="bento">
+    <article class="lead-card hud card reveal" id="preflight">
+      <div class="lead-copy">
+        <div class="meta"><span>Own product · PreflightPass</span><span class="live">● Live on npm</span></div>
+        <h3>Catch store rejections before you submit</h3>
+        <p>PreflightPass checks an Expo or React Native app for the problems that get apps rejected by Apple and Google. It runs on your own computer, from the terminal or inside Claude Code, Codex or Gemini CLI, and your code is never uploaded.</p>
+        <ul>
+          <li><b>39 checks</b>. Each finding cites the store guideline, shows where the problem is and how to fix it</li>
+          <li>A mock store review, a review packet, privacy form drafts and help answering a rejection</li>
+          <li>Built from the rejections and release problems I've fixed over 8 years of shipping apps</li>
+        </ul>
+        <div class="ctas"><a class="btn primary" href="https://preflightpass.dev" target="_blank" rel="noopener">Visit preflightpass.dev</a><a class="btn" href="https://www.npmjs.com/package/preflight-dev-mcp" target="_blank" rel="noopener">View on npm</a></div>
+        <div class="tags"><span>MCP</span><span>TypeScript</span><span>Node.js</span><span>GitHub Actions</span><span>Cloudflare Pages</span></div>
+      </div>
+      <div class="term" id="term">
+        <div class="bar"><i></i><i></i><i></i><span>sample-shop</span><em>real scan of a sample app</em></div>
+        <div class="body" id="termBody"></div>
+      </div>
+    </article>
+    <div class="bento after">
       <article class="card wide hud reveal">
         <div class="meta"><span>myAlfred.com · Dubai team</span><span class="live">● Current · remote</span></div>
         <h3>myAlfred</h3>
@@ -533,25 +565,16 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
         <div class="tags"><span class="ai">Gemini vision</span><span>Expo</span><span>Supabase</span><span>RevenueCat</span></div>
       </article>
 
-      <article class="card full hud reveal">
-        <div class="meta"><span>Own product · Developer tool</span><span class="wip">◆ Live · npm</span></div>
-        <h3>PreflightPass: catch store rejections before you submit</h3>
-        <p>An MCP server that checks an Expo or React Native app for App Store and Google Play rejection risks, right inside Claude Code, Cursor, Codex or Gemini CLI. Built from the rejections and release problems I have fixed over 8 years of shipping apps.</p>
-        <ul>
-          <li><b>37 code checks</b> across config, native settings, screens and SDKs. Each finding names the file, line, store guideline and the fix</li>
-          <li>Tools for a readiness report, a mock store review, a review packet, privacy form drafts and rejection explanations</li>
-          <li>Pro tier syncs App Store Connect and Google Play listing settings with read-only keys. Paid flow built end to end with license keys and checkout, and tested on my own apps</li>
-          <li>Published to npm as <b>preflight-dev-mcp</b> with automated GitHub releases, MIT licensed, plus a small site with docs on Cloudflare Pages</li>
-        </ul>
-        <div class="tags"><span>MCP</span><span>TypeScript</span><span>Node.js</span><span>npm</span><span>GitHub Actions</span><span>Cloudflare Pages</span></div>
-        <p style="margin-top:14px"><a class="btn" href="https://preflightpass.dev" target="_blank" rel="noopener">preflightpass.dev</a></p>
-      </article>
+
 
       <article class="card hud reveal">
-        <div class="meta"><span>Own product</span><span class="wip">◆ In development</span></div>
-        <h3>Porttuo</h3>
-        <p>Two-sided freight marketplace matching shippers with truck drivers: separate customer and driver apps on one Supabase backend.</p>
-        <div class="tags"><span>React Native</span><span>Supabase</span><span>Marketplace</span></div>
+        <div class="meta"><span>All my work</span><span>Since 2017</span></div>
+        <div class="big-num"><b><span data-count="30">30</span>+</b><span>apps worked on, for the App Store and Google Play</span></div>
+        <ul>
+          <li>Service-provider and booking apps</li>
+          <li>Social apps with video calls, audio calls and chat</li>
+          <li>Budget calculators, utilities and quiz games</li>
+        </ul>
       </article>
 
       <article class="card half hud reveal">
@@ -580,44 +603,35 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
         <div class="tags"><span>Expo Router</span><span>TypeScript</span><span>Local network</span><span>RevenueCat</span></div>
       </article>
 
-      <article class="card full hud reveal">
-        <div class="meta"><span>Agency years</span><span>2017 – 2025</span></div>
-        <h3>Client apps, both stores</h3>
-        <ul>
-          <li>Service-provider and booking apps</li>
-          <li>Social apps with video calls, audio calls and chat</li>
-          <li>Budget calculators, utilities and quiz games</li>
-        </ul>
-      </article>
     </div>
   </section>
 
   <section id="ai">
     <div class="sh">
       <div><div class="idx">02 / AI</div><h2 class="split">Building <span class="ac">with AI</span></h2></div>
-      <p class="reveal">I build AI agents and AI products, and I use AI to build everything else faster.</p>
+      <p class="reveal">I build AI products and tools that AI agents use, and I use AI to build everything else faster.</p>
     </div>
     <div class="bento">
       <article class="card wide reveal">
-        <div class="meta"><span>AI agent</span><span class="wip">◆ In development</span></div>
-        <h3>An AI sales agent that finds my clients</h3>
-        <p>An autonomous agent that hunts for leads on Google Maps and social media, writes and sends personalized cold emails, watches for replies, and alerts me when a client is ready to talk. Built to be run by voice, like a teammate.</p>
-        <div class="term" id="term">
-          <div class="bar"><i></i><i></i><i></i><span>agent@sales — run</span><em>demo · illustrative data</em></div>
-          <div class="body" id="termBody"></div>
-        </div>
+        <div class="meta"><span>Own product · Desktop app</span><span class="live">● In use</span></div>
+        <h3>App leads: finds the apps customers are complaining about</h3>
+        <p>A Mac app I designed and built with Claude for my own freelance work. It searches the App Store in 16 countries, reads recent reviews and finds business apps with a problem worth fixing, with the customers' own words as the evidence.</p>
+        <img class="wide-shot" src="shots/al-app.jpg" width="1500" height="1054" alt="App leads: a list of apps with problems, beside the customer reviews with the key words highlighted" loading="lazy">
+        <p class="cap">Shown with made-up companies.</p>
+        <div class="tags"><span class="ai">Built with Claude</span><span>JavaScript</span><span>App Store data</span><span>macOS</span></div>
       </article>
       <article class="card reveal">
-        <div class="meta"><span>Agent loop</span><span>Always on</span></div>
-        <h3>How it thinks</h3>
-        <div class="loop" id="loop" aria-label="Agent loop: find leads, write email, send, watch replies, alert me">
-          <div class="step"><b>01</b>Find leads<small>maps · socials</small></div>
-          <div class="step"><b>02</b>Write<small>LLM, personalized</small></div>
-          <div class="step"><b>03</b>Send<small>rate-limited</small></div>
-          <div class="step"><b>04</b>Watch<small>inbox replies</small></div>
-          <div class="step"><b>05</b>Alert me<small>voice · app</small></div>
+        <div class="meta"><span>App leads</span><span>Step by step</span></div>
+        <h3>How it works</h3>
+        <div class="loop" id="loop" aria-label="Steps: search the store, read reviews, rank them, check with Apple, contact the owner">
+          <div class="step"><b>01</b>Search<small>App Store</small></div>
+          <div class="step"><b>02</b>Read reviews<small>last 6 months</small></div>
+          <div class="step"><b>03</b>Rank<small>worst first</small></div>
+          <div class="step"><b>04</b>Check again<small>live with Apple</small></div>
+          <div class="step"><b>05</b>Contact<small>one by one</small></div>
         </div>
-        <p>Each step is a tool the model can call. A human stays in the loop before anything important goes out.</p>
+        <p>Nothing goes out by itself. I check every lead before I contact anyone.</p>
+        <p>It asks Apple for the latest version first, so I can see when a problem may already be fixed.</p>
       </article>
       <article class="card half reveal">
         <div class="meta"><span>AI products</span><span class="live">● Shipped</span></div>
@@ -679,7 +693,7 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
       <div class="proof">
         <article class="card reveal"><span class="k">Into client systems</span><h3>myAlfred integrations</h3><p>M2M auth for products calling webhooks over SQS queues, plus CRM features across several products.</p></article>
         <article class="card reveal"><span class="k">LLMs in production</span><h3>Newsflash &amp; Draip</h3><p>Gemini text and vision features shipped to real users, behind Supabase edge functions and subscriptions.</p></article>
-        <article class="card reveal"><span class="k">Agents that act</span><h3>AI sales agent</h3><p>Search, enrich, write, send, watch and alert: a tool-using agent with a human in the loop.</p></article>
+        <article class="card reveal"><span class="k">Tools for agents</span><h3>PreflightPass</h3><p>An MCP server that Claude Code, Codex and Gemini CLI use to check an app, with evidence for every finding.</p></article>
         <article class="card reveal"><span class="k">Client-facing</span><h3>8 years with clients</h3><p>Requirements, demos, releases and support for clients abroad, with four years leading the teams that delivered.</p></article>
       </div>
     </div>
@@ -709,7 +723,7 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
       <div class="cell reveal"><h3>Mobile</h3><p>React Native CLI and Expo, Expo Router, EAS Build, TypeScript, Redux Toolkit, native modules</p></div>
       <div class="cell reveal"><h3>Backend</h3><p>Node.js, GraphQL, REST, PHP/Laravel, Supabase (Postgres, Auth, Storage, Edge Functions)</p></div>
       <div class="cell reveal"><h3>Cloud &amp; auth</h3><p>AWS Cognito, M2M auth, SQS queues, webhooks, Vercel, Doppler</p></div>
-      <div class="cell reveal"><h3>AI</h3><p>Gemini text and vision in production, LLM APIs, tool calling, agents, Claude Code every day</p></div>
+      <div class="cell reveal"><h3>AI</h3><p>Gemini text and vision in production, LLM APIs, tool calling, MCP servers, Claude Code every day</p></div>
       <div class="cell reveal"><h3>Product</h3><p>Subscriptions with RevenueCat, payments, video and audio calling, chat, CRM</p></div>
       <div class="cell reveal"><h3>Leadership</h3><p>Architecture, code reviews, mentoring, releases, client communication</p></div>
     </div>
@@ -751,7 +765,7 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
   tickClock(); setInterval(tickClock, 15000);
 
   /* ---------- Role ticker ---------- */
-  const roles = ['iOS & Android apps', 'LLM features in production', 'AI agents with tools', 'client system integrations', 'forward deployed AI'];
+  const roles = ['iOS & Android apps', 'LLM features in production', 'tools for AI agents', 'client system integrations', 'forward deployed AI'];
   const typed = $('#typed'); let ri = 0, ci = 0, del = false;
   const typeStep = () => {
     if (reduce) { typed.textContent = roles.join(' · '); return; }
@@ -823,18 +837,21 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
     c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
   }));
 
-  /* ---------- Terminal (simulated agent run) ---------- */
+  /* ---------- Terminal (real PreflightPass 0.8.2 output, shortened) ---------- */
   const TERM = [
-    ['cmd', 'agent run --market "dental clinics, Dubai"'],
-    ['l', '› searching Google Maps ............ <span class="hl">48</span> businesses'],
-    ['l', '› enriching sites, socials, emails .. <span class="hl">31</span> reachable'],
-    ['l', '› scoring fit with LLM .............. <span class="hl">12</span> high intent'],
-    ['l', '› drafting personalized emails ...... <span class="hl">12</span> drafts'],
-    ['dim', '  awaiting human approval ✓'],
-    ['l', '› sending, rate limited 1 / 90s'],
-    ['l', '› watching inbox ...'],
-    ['ok', '✓ reply: "Can we talk on Thursday?"'],
-    ['hl', '⚑ alert sent → phone (voice)']
+    ['cmd', 'npx -y preflight-dev-mcp scan'],
+    ['l', 'Sample Shop · Expo SDK 54 · React Native 0.81'],
+    ['dim', '4 files read on this machine · nothing uploaded'],
+    ['hl', 'App Store: Not ready: fix 3 issues first'],
+    ['hl', 'Google Play: Not ready: fix 1 issue first'],
+    ['l', ' '],
+    ['l', '<span class="hl">1.</span> Accounts can be created but no in-app account deletion found'],
+    ['dim', '   Apple 5.1.1(v) · app/login.tsx:3'],
+    ['l', '<span class="hl">2.</span> Permission purpose strings missing or vague'],
+    ['dim', '   Apple 5.1.1(ii) · expo-camera'],
+    ['l', '<span class="hl">3.</span> No Restore Purchases option found'],
+    ['dim', '   Apple 3.1.1 · react-native-purchases'],
+    ['ok', 'Fix: Add a Restore Purchases button on the paywall and in settings']
   ];
   const termBody = $('#termBody'); let termRunning = false;
   const runTerm = () => {
@@ -842,7 +859,7 @@ footer { position: relative; z-index: 2; padding: 28px 0 36px; display: flex; ju
     if (reduce) { termBody.innerHTML = TERM.map(l => '<div class="' + l[0] + '">' + l[1] + '</div>').join(''); return; }
     let i = 0;
     const line = () => {
-      if (i >= TERM.length) { setTimeout(() => { termRunning = false; runTerm(); }, 4200); return; }
+      if (i >= TERM.length) { return; }
       const d = document.createElement('div'); d.className = TERM[i][0];
       if (TERM[i][0] === 'cmd') {
         const s = TERM[i][1]; let c = 0; termBody.appendChild(d);
